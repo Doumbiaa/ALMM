@@ -1,0 +1,50 @@
+16:40:19 dev 503
+16:40:22 devtest 487
+16:40:36 train 4365
+16:40:36 train (notebook file) 8386
+16:40:36 dev (notebook file) 503
+16:40:36 devtest (notebook file) 995
+16:45:47 loaded Qwen/Qwen3.5-27B params(B)= 14.95
+16:47:14 fp16 sanity loss: 0.13496693968772888
+16:47:15 LoRA targets: 498 e.g. ['down_proj', 'gate_proj', 'in_proj_a', 'in_proj_b', 'in_proj_qkv', 'in_proj_z', 'k_proj', 'linear_fc1', 'linear_fc2', 'o_proj', 'out_proj', 'q_proj', 'up_proj', 'v_proj']
+16:47:17 trainable params: 117030912
+16:47:17 training 525 steps x 16 examples, cap 3.0 h
+16:47:17 GPU memory after loading: ['17.1/39.5 GiB']
+17:30:10 dev 503
+17:30:13 devtest 487
+17:30:25 train 4365
+17:30:25 train (notebook file) 8386
+17:30:25 dev (notebook file) 503
+17:30:25 devtest (notebook file) 995
+17:35:31 loaded Qwen/Qwen3.5-27B params(B)= 14.95
+17:37:00 fp16 sanity loss: 0.13496693968772888
+17:37:01 LoRA targets: 498 e.g. ['down_proj', 'gate_proj', 'in_proj_a', 'in_proj_b', 'in_proj_qkv', 'in_proj_z', 'k_proj', 'linear_fc1', 'linear_fc2', 'o_proj', 'out_proj', 'q_proj', 'up_proj', 'v_proj']
+17:37:03 trainable params: 117030912
+17:37:17 RESUME: LoRA checkpoint at step 40/235, 0.38 h of training already done
+17:37:17 training 235 steps x 16 examples, cap 3.0 h
+17:37:17 GPU memory after loading: ['18.0/39.5 GiB']
+17:39:49 step 41/235 loss 0.7230 lr 9.27e-05 152.5s/step eta 8.22h skipped 0
+17:44:48 step 50/235 loss 0.6442 lr 8.92e-05 45.1s/step eta 2.32h skipped 0
+17:58:44 step 75/235 loss 0.5855 lr 7.69e-05 36.8s/step eta 1.63h skipped 0
+18:01:40 checkpoint saved at step 80
+18:12:51 step 100/235 loss 0.6965 lr 6.16e-05 35.6s/step eta 1.33h skipped 0
+18:24:04 checkpoint saved at step 120
+18:26:46 step 125/235 loss 0.7211 lr 4.50e-05 34.9s/step eta 1.07h skipped 0
+18:40:30 step 150/235 loss 0.5833 lr 2.90e-05 34.5s/step eta 0.81h skipped 0
+18:46:15 checkpoint saved at step 160
+18:54:40 step 175/235 loss 0.6767 lr 1.52e-05 34.4s/step eta 0.57h skipped 0
+19:08:39 step 200/235 loss 0.6131 lr 5.37e-06 34.3s/step eta 0.33h skipped 0
+19:08:47 checkpoint saved at step 200
+19:22:48 step 225/235 loss 0.6049 lr 4.46e-07 34.2s/step eta 0.10h skipped 0
+19:28:26 adapter saved
+19:29:26 predict devtest 0/995  e.g. Q='Mbwa huyu anatazama upande gani?' -> 'Juu'
+19:36:07 predict devtest 200/995  e.g. Q='Jengo la mawe la kihistoria lililopo mwishoni mwa njia kuu l' -> 'Kuba'
+19:42:55 predict devtest 400/995  e.g. Q='Kati ya nyama zote zinazochomwa juu ya wavu, ni aina gani ya' -> 'Soseji'
+19:50:04 predict devtest 600/995  e.g. Q='Kwenye maandishi yaliyo chini ya jina la hifadhi, kibao kina' -> 'Nafasi ya pili Afrika'
+19:57:24 predict devtest 800/995  e.g. Q='Kwenye jengo la kanisa kuu, mnara mrefu uliochongoka unapati' -> 'Upande unaotazama uwanja wa kati'
+20:05:29 saved devtest 995
+20:05:43 predict dev 0/503  e.g. Q='Mwakao linalofunika jukwaa hili lina umbo gani?' -> 'Kifuniko' (gold 'Upinde')
+20:12:20 predict dev 200/503  e.g. Q='Kuna matundu madogo mangapi ya chuma ya kupitishia hewa yali' -> '2' (gold '2')
+20:19:56 predict dev 400/503  e.g. Q='Masikio marefu yaliyochongwa pembeni mwa kichwa yanaanzia ju' -> 'Macho na mdomo' (gold 'Macho na mdomo')
+20:24:18 saved dev 503
+20:24:18 DONE

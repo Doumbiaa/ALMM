@@ -1,0 +1,20 @@
+20:45:41 dev 503
+20:45:46 devtest 487
+20:46:01 train 4365
+20:46:01 train (notebook file) 8386
+20:46:01 dev (notebook file) 503
+20:46:01 devtest (notebook file) 995
+20:49:53 loaded Qwen/Qwen3.5-27B params(B)= 14.95
+20:51:22 fp16 sanity loss: 0.14842313528060913
+20:51:26 RESUME: trained adapter loaded, training skipped
+20:52:29 predict devtest 0/995  e.g. Q='Mbwa huyu anatazama upande gani?' -> 'Juu'
+21:01:25 predict devtest 200/995  e.g. Q='Ni vyakula gani viwili vilivyowekwa kando kwenye bakuli mbil' -> 'Kiboko na chizi'
+21:10:47 predict devtest 400/995  e.g. Q='Mshale mweusi kwenye picha unaelekeza kwenye kiungo kinachou' -> 'Bluu'
+21:20:42 predict devtest 600/995  e.g. Q='Kwenye ukuta wa nyuma wenye dirisha kubwa lenye nakshi, nafa' -> 'Kushoto'
+21:30:38 predict devtest 800/995  e.g. Q='Kwenye jengo la kanisa kuu, mnara mrefu uliochongoka unapati' -> 'Upande unaotazama uwanja wa kati'
+21:41:00 saved devtest 995
+21:41:19 predict dev 0/503  e.g. Q='Paa kuu linalofunika jukwaa hili lina umbo gani?' -> 'Tao' (gold 'Upinde')
+21:50:21 predict dev 200/503  e.g. Q='Kwenye ukingo wa juu wa ukuta ulionyooka unaoelekea kulia, m' -> 'Mnuko' (gold 'Pembetatu')
+22:00:20 predict dev 400/503  e.g. Q='Masikio marefu yaliyochongwa pembeni mwa kichwa yanaanzia ju' -> 'Macho na mdomo' (gold 'Macho na mdomo')
+22:06:05 saved dev 503
+22:06:05 DONE

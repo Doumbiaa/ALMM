@@ -1,0 +1,50 @@
+{
+ "dev_scores": {
+  "few-shot 27B (run 1)": 0.7933054566383362,
+  "27B + LoRA": 0.8286437392234802,
+  "fusion LoRA + few-shot (0.5)": 0.8297485113143921,
+  "fusion LoRA + few-shot (1.0)": 0.8275229930877686
+ },
+ "kept": "fusion LoRA + few-shot (0.5)",
+ "dev_bertscore_f1": 0.8297485113143921,
+ "dev_exact": 0.4135188866799205,
+ "asr": {
+  "zeroshot": {
+   "WER": 0.2278778386844166,
+   "CER": 0.03242268125010157,
+   "exact": 0.0437375745526839
+  },
+  "finetuned": {
+   "WER": 0.017129992169146437,
+   "CER": 0.0036729453446230353,
+   "exact": 0.7892644135188867
+  }
+ },
+ "lora_steps": 235,
+ "lora_questions_seen": 3760,
+ "n": {
+  "train": 8386,
+  "dev": 503,
+  "devtest": 995
+ },
+ "hours": {
+  "data ready": 0.01,
+  "LoRA training + answers done": 2.93,
+  "submission written": 2.93
+ },
+ "config": {
+  "tag": "qwen35_27b_lora_t1",
+  "model": "Qwen/Qwen3.5-27B",
+  "k": 8,
+  "n_samples": 2,
+  "epochs": 1.0,
+  "lr": 0.0001,
+  "rank": 16,
+  "micro": 1,
+  "accum": 16,
+  "train_pix": 409600,
+  "infer_pix": 802816,
+  "infer_batch": 8,
+  "train_hours": 3.0
+ }
+}

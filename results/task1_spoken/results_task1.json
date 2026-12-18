@@ -1,0 +1,91 @@
+{
+ "dev_bertscore_f1": 0.7933054566383362,
+ "dev_exact": 0.31610337972166996,
+ "dev_exact_nocase": 0.40159045725646125,
+ "asr": {
+  "zeroshot": {
+   "WER": 0.2278778386844166,
+   "CER": 0.03242268125010157,
+   "exact": 0.0437375745526839
+  },
+  "finetuned": {
+   "WER": 0.017129992169146437,
+   "CER": 0.0036729453446230353,
+   "exact": 0.7892644135188867
+  }
+ },
+ "asr_kept": "finetuned",
+ "asr_finetune_steps": 1049,
+ "f1_by_wer_bin": {
+  "0": [
+   0.7942337393760681,
+   397
+  ],
+  "(0,10%]": [
+   0.7837855219841003,
+   78
+  ],
+  "(10,30%]": [
+   0.8066635727882385,
+   28
+  ]
+ },
+ "f1_by_question_type": {
+  "gani": [
+   0.7548373341560364,
+   157
+  ],
+  "upande": [
+   0.7618449330329895,
+   100
+  ],
+  "rangi": [
+   0.7586425542831421,
+   97
+  ],
+  "ngapi": [
+   0.9464263916015625,
+   74
+  ],
+  "other": [
+   0.8249021768569946,
+   66
+  ],
+  "nini": [
+   0.74180006980896,
+   6
+  ],
+  "wapi": [
+   0.578354001045227,
+   2
+  ],
+  "nani": [
+   0.6637653708457947,
+   1
+  ]
+ },
+ "n": {
+  "train": 8386,
+  "dev": 503,
+  "devtest": 995
+ },
+ "hours": {
+  "data ready": 0.01,
+  "image features done": 0.14,
+  "27B downloaded": 0.14,
+  "ASR done": 0.65,
+  "retrieval done": 0.66,
+  "QA done": 2.82,
+  "submission written": 2.83
+ },
+ "config": {
+  "asr": "openai/whisper-large-v3-turbo",
+  "asr_epochs": 2.0,
+  "tag": "qwen35_27b_fewshot",
+  "model": "Qwen/Qwen3.5-27B",
+  "k": 8,
+  "n_samples": 2,
+  "infer_batch": 4,
+  "infer_pix": 409600
+ }
+}

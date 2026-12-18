@@ -1,0 +1,31 @@
+{
+ "dev_scores": {
+  "v7 ensemble (leaderboard 0.7888)": 0.805630624294281,
+  "27B + LoRA": 0.8319060206413269,
+  "LoRA + 27B few-shot (0.5)": 0.8309478163719177,
+  "LoRA + v7 ensemble (x0.5)": 0.8343395590782166,
+  "LoRA + v7 ensemble (x1.0)": 0.835740327835083
+ },
+ "kept": "LoRA + v7 ensemble (x1.0)",
+ "dev_bertscore_f1": 0.835740327835083,
+ "dev_exact": 0.4194831013916501,
+ "n": {
+  "train": 8386,
+  "dev": 503,
+  "devtest": 995
+ },
+ "hours": {
+  "data + retrieval ready": 0.02,
+  "LoRA answers done": 1.44,
+  "submission written": 1.45
+ },
+ "config": {
+  "tag": "qwen35_27b_lora_t2",
+  "model": "Qwen/Qwen3.5-27B",
+  "k": 8,
+  "n_samples": 4,
+  "infer_pix": 802816,
+  "infer_batch": 8
+ },
+ "lora_from": "Task 1 run 2 (Qwen3.5-27B LoRA on the written train questions)"
+}

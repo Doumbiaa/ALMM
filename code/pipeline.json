@@ -1,0 +1,24 @@
+{
+ "base_model": "Qwen/Qwen3.5-27B",
+ "lora": {
+  "tag": "qwen35_27b_lora_t1",
+  "model": "Qwen/Qwen3.5-27B",
+  "k": 8,
+  "n_samples": 2,
+  "epochs": 1.0,
+  "lr": 0.0001,
+  "rank": 16,
+  "micro": 1,
+  "accum": 16,
+  "train_pix": 409600,
+  "infer_pix": 802816,
+  "infer_batch": 8
+ },
+ "preprocessing": {
+  "answers": "NFC, quotes, spaces, trailing punctuation, synonyms {'buluu': 'Bluu', 'samawati': 'Bluu', 'hudhurungi': 'Kahawia', 'manjano': 'Njano'}, first letter uppercase",
+  "images": "EXIF orientation; train 640x640 with 60-100% resolution jitter + colour jitter (no flips); answer at 896x896"
+ },
+ "retrieval": "8 of the 12 nearest (SigLIP2 image 0.2 + TF-IDF)",
+ "answer_choice": "greedy x2 + 2 samples, MBR with the official mmBERT scorer, then capitalization",
+ "task2_use": "mmcqa_vlm.py ... --tag <dir containing adapter/> : the adapter is loaded and training is skipped"
+}
